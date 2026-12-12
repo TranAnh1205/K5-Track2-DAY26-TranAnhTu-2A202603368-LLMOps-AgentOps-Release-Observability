@@ -1,0 +1,5 @@
+$ gate: baseline đầy đủ (n=20) vs candidate --limit 10
+
+GATE (gate-v1): INCONCLUSIVE
+  - candidate n=10 < min_samples=15
+exit=2
