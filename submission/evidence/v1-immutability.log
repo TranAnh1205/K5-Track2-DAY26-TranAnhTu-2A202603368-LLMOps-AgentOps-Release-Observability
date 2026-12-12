@@ -1,0 +1,5 @@
+Lệnh: python src/run.py eval --label production
+Bối cảnh: chạy trong bản sao tạm của repo, production trỏ về v1; chỉ trong bản sao này đổi temperature 0.2 -> 0.3 ở v1.yaml.
+Exit code: 1
+File release/bundles/v1.yaml đã bị sửa sau khi đăng ký: digest sha256:f749318531a3be89 khác sha256:417e8368e80dc27a trong registry. Version là bất biến — hoàn tác thay đổi và tạo bundle mới.
+Repo chính vẫn giữ production = v2; v1.yaml và registry.json trong repo chính không thay đổi.
